@@ -1,0 +1,1563 @@
+{
+ "v": 1,
+ "computedAt": "2026-12-17T20:13:25.852Z",
+ "namesRead": 46285,
+ "confirmed": 5069,
+ "kinds": {
+  "panel": 3913,
+  "likely": 112,
+  "store": 331
+ },
+ "live": 3819,
+ "gone": 1044,
+ "quiet": 206,
+ "listed": 196,
+ "countries": [
+  {
+   "key": "IN",
+   "n": 423
+  },
+  {
+   "key": "TR",
+   "n": 216
+  },
+  {
+   "key": "BR",
+   "n": 144
+  },
+  {
+   "key": "BD",
+   "n": 132
+  },
+  {
+   "key": "KR",
+   "n": 97
+  },
+  {
+   "key": "ID",
+   "n": 96
+  },
+  {
+   "key": "PK",
+   "n": 76
+  },
+  {
+   "key": "RU",
+   "n": 68
+  },
+  {
+   "key": "EG",
+   "n": 63
+  },
+  {
+   "key": "NG",
+   "n": 61
+  },
+  {
+   "key": "GB",
+   "n": 46
+  },
+  {
+   "key": "VN",
+   "n": 44
+  },
+  {
+   "key": "TH",
+   "n": 38
+  },
+  {
+   "key": "MY",
+   "n": 24
+  },
+  {
+   "key": "PH",
+   "n": 22
+  },
+  {
+   "key": "KE",
+   "n": 13
+  },
+  {
+   "key": "AE",
+   "n": 12
+  },
+  {
+   "key": "MX",
+   "n": 11
+  },
+  {
+   "key": "UA",
+   "n": 11
+  },
+  {
+   "key": "LB",
+   "n": 10
+  },
+  {
+   "key": "JP",
+   "n": 9
+  },
+  {
+   "key": "CO",
+   "n": 8
+  },
+  {
+   "key": "FR",
+   "n": 8
+  },
+  {
+   "key": "IT",
+   "n": 8
+  },
+  {
+   "key": "NP",
+   "n": 8
+  },
+  {
+   "key": "AR",
+   "n": 7
+  },
+  {
+   "key": "IR",
+   "n": 7
+  },
+  {
+   "key": "MA",
+   "n": 6
+  },
+  {
+   "key": "PE",
+   "n": 6
+  },
+  {
+   "key": "TW",
+   "n": 6
+  },
+  {
+   "key": "AZ",
+   "n": 5
+  },
+  {
+   "key": "CN",
+   "n": 5
+  },
+  {
+   "key": "DE",
+   "n": 5
+  },
+  {
+   "key": "ES",
+   "n": 5
+  },
+  {
+   "key": "PL",
+   "n": 5
+  },
+  {
+   "key": "SA",
+   "n": 5
+  },
+  {
+   "key": "IQ",
+   "n": 4
+  },
+  {
+   "key": "KH",
+   "n": 4
+  },
+  {
+   "key": "SY",
+   "n": 4
+  },
+  {
+   "key": "UZ",
+   "n": 4
+  },
+  {
+   "key": "UG",
+   "n": 3
+  },
+  {
+   "key": "GH",
+   "n": 2
+  },
+  {
+   "key": "IL",
+   "n": 2
+  },
+  {
+   "key": "JO",
+   "n": 2
+  },
+  {
+   "key": "US",
+   "n": 2
+  },
+  {
+   "key": "CI",
+   "n": 1
+  },
+  {
+   "key": "CM",
+   "n": 1
+  },
+  {
+   "key": "DZ",
+   "n": 1
+  },
+  {
+   "key": "HK",
+   "n": 1
+  },
+  {
+   "key": "MM",
+   "n": 1
+  },
+  {
+   "key": "RO",
+   "n": 1
+  },
+  {
+   "key": "SN",
+   "n": 1
+  },
+  {
+   "key": "TN",
+   "n": 1
+  },
+  {
+   "key": "TZ",
+   "n": 1
+  }
+ ],
+ "countryKnown": 1746,
+ "software": [
+  {
+   "key": "perfectpanel",
+   "n": 2591
+  },
+  {
+   "key": "custom",
+   "n": 193
+  },
+  {
+   "key": "smartpanel",
+   "n": 110
+  },
+  {
+   "key": "socpanel",
+   "n": 84
+  },
+  {
+   "key": "myrentalpanel",
+   "n": 70
+  },
+  {
+   "key": "wordpress",
+   "n": 29
+  },
+  {
+   "key": "excelpanel",
+   "n": 27
+  },
+  {
+   "key": "officialrentalpanel",
+   "n": 20
+  },
+  {
+   "key": "rentalpanel",
+   "n": 18
+  },
+  {
+   "key": "paneln",
+   "n": 9
+  }
+ ],
+ "softwareKnown": 3151,
+ "currencies": [
+  {
+   "key": "USD",
+   "n": 862
+  },
+  {
+   "key": "INR",
+   "n": 203
+  },
+  {
+   "key": "BRL",
+   "n": 60
+  },
+  {
+   "key": "TRY",
+   "n": 60
+  },
+  {
+   "key": "CNY",
+   "n": 54
+  },
+  {
+   "key": "NGN",
+   "n": 34
+  },
+  {
+   "key": "IDR",
+   "n": 30
+  },
+  {
+   "key": "JPY",
+   "n": 19
+  },
+  {
+   "key": "EUR",
+   "n": 17
+  },
+  {
+   "key": "PHP",
+   "n": 17
+  },
+  {
+   "key": "RUB",
+   "n": 17
+  },
+  {
+   "key": "BDT",
+   "n": 5
+  },
+  {
+   "key": "GBP",
+   "n": 5
+  },
+  {
+   "key": "PKR",
+   "n": 3
+  },
+  {
+   "key": "ILS",
+   "n": 1
+  },
+  {
+   "key": "UAH",
+   "n": 1
+  }
+ ],
+ "currencyKnown": 1388,
+ "payments": [
+  {
+   "key": "credit-card",
+   "n": 337
+  },
+  {
+   "key": "crypto",
+   "n": 277
+  },
+  {
+   "key": "paypal",
+   "n": 139
+  },
+  {
+   "key": "binance-pay",
+   "n": 119
+  },
+  {
+   "key": "usdt",
+   "n": 111
+  },
+  {
+   "key": "upi",
+   "n": 104
+  },
+  {
+   "key": "paytm",
+   "n": 80
+  },
+  {
+   "key": "bkash",
+   "n": 67
+  },
+  {
+   "key": "nagad",
+   "n": 63
+  },
+  {
+   "key": "bank-transfer",
+   "n": 61
+  },
+  {
+   "key": "perfect-money",
+   "n": 61
+  },
+  {
+   "key": "payeer",
+   "n": 59
+  },
+  {
+   "key": "apple-pay",
+   "n": 57
+  },
+  {
+   "key": "jazzcash",
+   "n": 32
+  },
+  {
+   "key": "phonepe",
+   "n": 32
+  },
+  {
+   "key": "easypaisa",
+   "n": 30
+  },
+  {
+   "key": "skrill",
+   "n": 29
+  },
+  {
+   "key": "papara",
+   "n": 6
+  }
+ ],
+ "paymentsKnown": 460,
+ "languages": [
+  {
+   "key": "en",
+   "n": 3154
+  },
+  {
+   "key": "tr",
+   "n": 207
+  },
+  {
+   "key": "ar",
+   "n": 187
+  },
+  {
+   "key": "ru",
+   "n": 173
+  },
+  {
+   "key": "pt",
+   "n": 151
+  },
+  {
+   "key": "zh",
+   "n": 138
+  },
+  {
+   "key": "ko",
+   "n": 125
+  },
+  {
+   "key": "es",
+   "n": 123
+  },
+  {
+   "key": "id",
+   "n": 105
+  },
+  {
+   "key": "fr",
+   "n": 72
+  },
+  {
+   "key": "hi",
+   "n": 67
+  },
+  {
+   "key": "th",
+   "n": 67
+  },
+  {
+   "key": "de",
+   "n": 65
+  },
+  {
+   "key": "vi",
+   "n": 60
+  },
+  {
+   "key": "it",
+   "n": 44
+  },
+  {
+   "key": "ja",
+   "n": 42
+  },
+  {
+   "key": "fa",
+   "n": 40
+  },
+  {
+   "key": "bn",
+   "n": 38
+  },
+  {
+   "key": "uk",
+   "n": 30
+  },
+  {
+   "key": "pl",
+   "n": 27
+  },
+  {
+   "key": "ur",
+   "n": 21
+  },
+  {
+   "key": "bp",
+   "n": 16
+  },
+  {
+   "key": "nl",
+   "n": 10
+  },
+  {
+   "key": "az",
+   "n": 9
+  },
+  {
+   "key": "ms",
+   "n": 9
+  },
+  {
+   "key": "uz",
+   "n": 8
+  },
+  {
+   "key": "ro",
+   "n": 7
+  },
+  {
+   "key": "he",
+   "n": 5
+  },
+  {
+   "key": "el",
+   "n": 4
+  },
+  {
+   "key": "bg",
+   "n": 3
+  },
+  {
+   "key": "hy",
+   "n": 3
+  },
+  {
+   "key": "sv",
+   "n": 3
+  },
+  {
+   "key": "af",
+   "n": 2
+  },
+  {
+   "key": "cs",
+   "n": 2
+  },
+  {
+   "key": "ka",
+   "n": 2
+  },
+  {
+   "key": "sr",
+   "n": 2
+  },
+  {
+   "key": "ta",
+   "n": 2
+  },
+  {
+   "key": "am",
+   "n": 1
+  },
+  {
+   "key": "as",
+   "n": 1
+  },
+  {
+   "key": "be",
+   "n": 1
+  },
+  {
+   "key": "bs",
+   "n": 1
+  },
+  {
+   "key": "ca",
+   "n": 1
+  },
+  {
+   "key": "da",
+   "n": 1
+  },
+  {
+   "key": "hu",
+   "n": 1
+  },
+  {
+   "key": "iw",
+   "n": 1
+  },
+  {
+   "key": "kk",
+   "n": 1
+  },
+  {
+   "key": "la",
+   "n": 1
+  },
+  {
+   "key": "ln",
+   "n": 1
+  },
+  {
+   "key": "mk",
+   "n": 1
+  },
+  {
+   "key": "ml",
+   "n": 1
+  },
+  {
+   "key": "nb",
+   "n": 1
+  },
+  {
+   "key": "pa",
+   "n": 1
+  },
+  {
+   "key": "rw",
+   "n": 1
+  },
+  {
+   "key": "sk",
+   "n": 1
+  },
+  {
+   "key": "sn",
+   "n": 1
+  },
+  {
+   "key": "sq",
+   "n": 1
+  },
+  {
+   "key": "sw",
+   "n": 1
+  },
+  {
+   "key": "zu",
+   "n": 1
+  }
+ ],
+ "platforms": [
+  {
+   "key": "instagram",
+   "n": 3056
+  },
+  {
+   "key": "youtube",
+   "n": 2827
+  },
+  {
+   "key": "facebook",
+   "n": 2651
+  },
+  {
+   "key": "tiktok",
+   "n": 2547
+  },
+  {
+   "key": "telegram",
+   "n": 2484
+  },
+  {
+   "key": "twitter",
+   "n": 2460
+  },
+  {
+   "key": "whatsapp",
+   "n": 1928
+  },
+  {
+   "key": "spotify",
+   "n": 1414
+  },
+  {
+   "key": "linkedin",
+   "n": 1286
+  },
+  {
+   "key": "twitch",
+   "n": 1103
+  },
+  {
+   "key": "snapchat",
+   "n": 839
+  },
+  {
+   "key": "discord",
+   "n": 809
+  },
+  {
+   "key": "soundcloud",
+   "n": 802
+  },
+  {
+   "key": "threads",
+   "n": 764
+  },
+  {
+   "key": "pinterest",
+   "n": 762
+  },
+  {
+   "key": "reddit",
+   "n": 672
+  },
+  {
+   "key": "kick",
+   "n": 615
+  },
+  {
+   "key": "website-traffic",
+   "n": 464
+  },
+  {
+   "key": "quora",
+   "n": 347
+  },
+  {
+   "key": "vk",
+   "n": 308
+  },
+  {
+   "key": "audiomack",
+   "n": 241
+  },
+  {
+   "key": "trustpilot",
+   "n": 228
+  },
+  {
+   "key": "likee",
+   "n": 227
+  },
+  {
+   "key": "rumble",
+   "n": 195
+  },
+  {
+   "key": "shopee",
+   "n": 179
+  },
+  {
+   "key": "deezer",
+   "n": 154
+  },
+  {
+   "key": "clubhouse",
+   "n": 153
+  },
+  {
+   "key": "apple-music",
+   "n": 144
+  },
+  {
+   "key": "vimeo",
+   "n": 139
+  },
+  {
+   "key": "app-stores",
+   "n": 129
+  },
+  {
+   "key": "line",
+   "n": 123
+  },
+  {
+   "key": "shazam",
+   "n": 116
+  },
+  {
+   "key": "medium",
+   "n": 106
+  },
+  {
+   "key": "kwai",
+   "n": 105
+  },
+  {
+   "key": "reviews",
+   "n": 81
+  },
+  {
+   "key": "github",
+   "n": 73
+  },
+  {
+   "key": "google-reviews",
+   "n": 68
+  },
+  {
+   "key": "mixcloud",
+   "n": 64
+  },
+  {
+   "key": "roblox",
+   "n": 58
+  },
+  {
+   "key": "behance",
+   "n": 33
+  },
+  {
+   "key": "bigo",
+   "n": 26
+  },
+  {
+   "key": "steam",
+   "n": 19
+  },
+  {
+   "key": "tumblr",
+   "n": 18
+  },
+  {
+   "key": "onlyfans",
+   "n": 14
+  }
+ ],
+ "tlds": [
+  {
+   "key": "com",
+   "n": 2634
+  },
+  {
+   "key": "net",
+   "n": 197
+  },
+  {
+   "key": "in",
+   "n": 150
+  },
+  {
+   "key": "shop",
+   "n": 72
+  },
+  {
+   "key": "pro",
+   "n": 53
+  },
+  {
+   "key": "ru",
+   "n": 53
+  },
+  {
+   "key": "top",
+   "n": 53
+  },
+  {
+   "key": "kr",
+   "n": 49
+  },
+  {
+   "key": "org",
+   "n": 49
+  },
+  {
+   "key": "br",
+   "n": 39
+  },
+  {
+   "key": "online",
+   "n": 34
+  },
+  {
+   "key": "id",
+   "n": 33
+  },
+  {
+   "key": "store",
+   "n": 32
+  },
+  {
+   "key": "site",
+   "n": 31
+  },
+  {
+   "key": "co",
+   "n": 28
+  },
+  {
+   "key": "io",
+   "n": 26
+  },
+  {
+   "key": "xyz",
+   "n": 26
+  },
+  {
+   "key": "cc",
+   "n": 13
+  },
+  {
+   "key": "tr",
+   "n": 13
+  },
+  {
+   "key": "club",
+   "n": 10
+  },
+  {
+   "key": "me",
+   "n": 10
+  },
+  {
+   "key": "vip",
+   "n": 10
+  },
+  {
+   "key": "biz",
+   "n": 9
+  },
+  {
+   "key": "su",
+   "n": 8
+  },
+  {
+   "key": "ke",
+   "n": 7
+  },
+  {
+   "key": "pk",
+   "n": 7
+  },
+  {
+   "key": "app",
+   "n": 6
+  },
+  {
+   "key": "cloud",
+   "n": 6
+  },
+  {
+   "key": "ng",
+   "n": 6
+  },
+  {
+   "key": "tw",
+   "n": 6
+  }
+ ],
+ "hosts": [
+  {
+   "key": "OVH SAS",
+   "n": 2511
+  },
+  {
+   "key": "Hostinger Operations UAB",
+   "n": 173
+  },
+  {
+   "key": "IQWeb FZ-LLC",
+   "n": 96
+  },
+  {
+   "key": "Hetzner Online GmbH",
+   "n": 84
+  },
+  {
+   "key": "Namecheap, Inc.",
+   "n": 29
+  },
+  {
+   "key": "Amazon.com, Inc.",
+   "n": 27
+  },
+  {
+   "key": "Webhosting Holdings LLC",
+   "n": 13
+  },
+  {
+   "key": "Contabo GmbH",
+   "n": 11
+  },
+  {
+   "key": "guzelhosting - GNET Internet Telekomunikasyon A.S.",
+   "n": 9
+  },
+  {
+   "key": "Leaseweb Deutschland GmbH",
+   "n": 8
+  },
+  {
+   "key": "JSC Selectel",
+   "n": 7
+  },
+  {
+   "key": "WHG Hosting Services Ltd",
+   "n": 7
+  },
+  {
+   "key": "DigitalOcean, LLC",
+   "n": 6
+  },
+  {
+   "key": "TWENTYI - 20i Limited",
+   "n": 6
+  },
+  {
+   "key": "Tomattos Technologies Ltd.",
+   "n": 5
+  },
+  {
+   "key": "Wolast Technologies",
+   "n": 5
+  },
+  {
+   "key": "EXONHOST",
+   "n": 4
+  },
+  {
+   "key": "FiberState, LLC",
+   "n": 4
+  },
+  {
+   "key": "IXROOT LTD",
+   "n": 4
+  },
+  {
+   "key": "JOY SERVICES",
+   "n": 4
+  },
+  {
+   "key": "Mevspace - MEVSPACE sp. z o.o.",
+   "n": 4
+  },
+  {
+   "key": "PT Deneva",
+   "n": 4
+  },
+  {
+   "key": "TimeWeb-AS - JSC _TIMEWEB_",
+   "n": 4
+  },
+  {
+   "key": "YottaSrc",
+   "n": 4
+  },
+  {
+   "key": "ACCELERATED-IT - firstcolo GmbH",
+   "n": 3
+  }
+ ],
+ "hostCountries": [
+  {
+   "key": "FR",
+   "n": 2506
+  },
+  {
+   "key": "DE",
+   "n": 167
+  },
+  {
+   "key": "US",
+   "n": 143
+  },
+  {
+   "key": "AE",
+   "n": 111
+  },
+  {
+   "key": "LT",
+   "n": 78
+  },
+  {
+   "key": "TR",
+   "n": 32
+  },
+  {
+   "key": "GB",
+   "n": 21
+  },
+  {
+   "key": "RU",
+   "n": 21
+  },
+  {
+   "key": "BD",
+   "n": 17
+  },
+  {
+   "key": "CA",
+   "n": 12
+  },
+  {
+   "key": "IN",
+   "n": 9
+  },
+  {
+   "key": "ID",
+   "n": 7
+  },
+  {
+   "key": "PL",
+   "n": 5
+  },
+  {
+   "key": "UA",
+   "n": 5
+  },
+  {
+   "key": "VN",
+   "n": 4
+  },
+  {
+   "key": "SC",
+   "n": 3
+  },
+  {
+   "key": "SG",
+   "n": 3
+  },
+  {
+   "key": "BE",
+   "n": 2
+  },
+  {
+   "key": "HK",
+   "n": 2
+  },
+  {
+   "key": "IR",
+   "n": 2
+  },
+  {
+   "key": "NL",
+   "n": 2
+  },
+  {
+   "key": "AT",
+   "n": 1
+  },
+  {
+   "key": "BG",
+   "n": 1
+  },
+  {
+   "key": "CH",
+   "n": 1
+  },
+  {
+   "key": "CN",
+   "n": 1
+  },
+  {
+   "key": "CY",
+   "n": 1
+  },
+  {
+   "key": "EE",
+   "n": 1
+  },
+  {
+   "key": "IL",
+   "n": 1
+  },
+  {
+   "key": "KR",
+   "n": 1
+  },
+  {
+   "key": "SK",
+   "n": 1
+  }
+ ],
+ "cdn": [
+  {
+   "key": "Cloudflare",
+   "n": 626
+  },
+  {
+   "key": "Fastly",
+   "n": 4
+  },
+  {
+   "key": "CDN77",
+   "n": 3
+  },
+  {
+   "key": "bunny.net",
+   "n": 3
+  }
+ ],
+ "registrars": [
+  {
+   "key": "NameSilo, LLC",
+   "n": 8
+  },
+  {
+   "key": "GoDaddy.com, LLC",
+   "n": 5
+  },
+  {
+   "key": "NameCheap, Inc.",
+   "n": 5
+  },
+  {
+   "key": "Gname.com Pte. Ltd.",
+   "n": 3
+  },
+  {
+   "key": "HOSTINGER operations, UAB",
+   "n": 3
+  },
+  {
+   "key": "NameSilo,LLC",
+   "n": 3
+  },
+  {
+   "key": "Isimtescil Bilisim A.S.",
+   "n": 2
+  },
+  {
+   "key": "Spaceship, Inc.",
+   "n": 2
+  },
+  {
+   "key": "Web Commerce Communications Limited dba WebNic.cc",
+   "n": 2
+  },
+  {
+   "key": "iNET SOFTWARE COMPANY LIMITED",
+   "n": 2
+  },
+  {
+   "key": "Chengdu West Dimension Digital Technology Co., Ltd.",
+   "n": 1
+  },
+  {
+   "key": "GMO Internet Group, Inc. d/b/a Onamae.com",
+   "n": 1
+  },
+  {
+   "key": "GoDaddy",
+   "n": 1
+  },
+  {
+   "key": "Ligne Web Services SAS dba LWS",
+   "n": 1
+  },
+  {
+   "key": "Net-Chinese Co., Ltd.",
+   "n": 1
+  },
+  {
+   "key": "Nics Telekomunikasyon A.S.",
+   "n": 1
+  },
+  {
+   "key": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+   "n": 1
+  },
+  {
+   "key": "RUCENTER-SU",
+   "n": 1
+  },
+  {
+   "key": "阿里巴巴云计算（北京）有限公司",
+   "n": 1
+  }
+ ],
+ "social": [
+  {
+   "key": "telegram",
+   "n": 614
+  },
+  {
+   "key": "instagram",
+   "n": 269
+  },
+  {
+   "key": "youtube",
+   "n": 159
+  },
+  {
+   "key": "facebook",
+   "n": 144
+  },
+  {
+   "key": "x",
+   "n": 110
+  }
+ ],
+ "ages": [
+  {
+   "bucket": "under 6 months",
+   "n": 5
+  },
+  {
+   "bucket": "6 to 12 months",
+   "n": 5
+  },
+  {
+   "bucket": "1 to 2 years",
+   "n": 7
+  },
+  {
+   "bucket": "2 to 4 years",
+   "n": 12
+  },
+  {
+   "bucket": "4 to 8 years",
+   "n": 13
+  },
+  {
+   "bucket": "over 8 years",
+   "n": 2
+  }
+ ],
+ "ageKnown": 44,
+ "medianAgeYears": 2.9848304957284455,
+ "registeredByYear": [
+  {
+   "year": 2017,
+   "n": 2
+  },
+  {
+   "year": 2019,
+   "n": 3
+  },
+  {
+   "year": 2020,
+   "n": 4
+  },
+  {
+   "year": 2021,
+   "n": 2
+  },
+  {
+   "year": 2022,
+   "n": 4
+  },
+  {
+   "year": 2023,
+   "n": 7
+  },
+  {
+   "year": 2024,
+   "n": 5
+  },
+  {
+   "year": 2025,
+   "n": 7
+  },
+  {
+   "year": 2026,
+   "n": 10
+  }
+ ],
+ "expiringSoon": 6,
+ "openLists": 1576,
+ "closedLists": 2197,
+ "listingsRead": 1851453,
+ "medianListings": 424,
+ "largest": [
+  {
+   "domain": "nsboostbd.com",
+   "name": "NSBOOSTBD",
+   "n": 9925
+  },
+  {
+   "domain": "bulksmm.in",
+   "name": "BulkSMM",
+   "n": 9915
+  },
+  {
+   "domain": "thelordofthepanels.com",
+   "name": "TheLordOfThePanels",
+   "n": 9897
+  },
+  {
+   "domain": "cgyinliu.com",
+   "name": "cgyinliu.com",
+   "n": 9420
+  },
+  {
+   "domain": "s-smm.ru",
+   "name": "s-smm.ru",
+   "n": 9104
+  },
+  {
+   "domain": "ggyinliu.top",
+   "name": "ggyinliu.top",
+   "n": 8862
+  },
+  {
+   "domain": "smm.day",
+   "name": "SMM DAY",
+   "n": 8683
+  },
+  {
+   "domain": "mysmmpanel.net",
+   "name": "mysmmpanel.net",
+   "n": 8617
+  },
+  {
+   "domain": "smmglow.com",
+   "name": "SMMGLOW",
+   "n": 8577
+  },
+  {
+   "domain": "crescitaly.com",
+   "name": "Crescitaly",
+   "n": 8551
+  }
+ ],
+ "minDeposit": {
+  "known": 76,
+  "median": 1,
+  "free": 50
+ },
+ "features": [
+  {
+   "key": "hasApi",
+   "n": 2806
+  },
+  {
+   "key": "hasDripFeed",
+   "n": 1671
+  },
+  {
+   "key": "supportsMassOrder",
+   "n": 1652
+  },
+  {
+   "key": "hasTicketSupport",
+   "n": 740
+  },
+  {
+   "key": "hasRefill",
+   "n": 645
+  },
+  {
+   "key": "hasLiveChat",
+   "n": 300
+  },
+  {
+   "key": "hasChildPanel",
+   "n": 258
+  },
+  {
+   "key": "hasGeoTargeting",
+   "n": 189
+  },
+  {
+   "key": "hasCancelButton",
+   "n": 158
+  },
+  {
+   "key": "hasFreeTrial",
+   "n": 116
+  },
+  {
+   "key": "hasSubscriptions",
+   "n": 54
+  }
+ ],
+ "featuresOf": 3270,
+ "hygiene": {
+  "of": 3819,
+  "badTls": 4,
+  "noTerms": 1201,
+  "noRefund": 2719,
+  "noPrivacy": 3168,
+  "noContact": 2714,
+  "blocksAi": 120,
+  "llmsTxt": 398
+ },
+ "counters": {
+  "known": 963,
+  "largest": [
+   {
+    "domain": "smmfamego.com",
+    "name": "SmmFameGo",
+    "n": 100100000000,
+    "exact": false
+   },
+   {
+    "domain": "luxplanb.com",
+    "name": "luxplanb.com",
+    "n": 9845289932,
+    "exact": true
+   },
+   {
+    "domain": "affollowar.top",
+    "name": "affollowar.top",
+    "n": 9814231099,
+    "exact": true
+   },
+   {
+    "domain": "perfectpanel.pk",
+    "name": "Perfect Panel",
+    "n": 8709330846,
+    "exact": true
+   },
+   {
+    "domain": "hsfollow.com",
+    "name": "hsfollow.com",
+    "n": 2730249105,
+    "exact": true
+   },
+   {
+    "domain": "socialmediagrowtips.com",
+    "name": "socialmediagrowtips.com",
+    "n": 2356655487,
+    "exact": true
+   },
+   {
+    "domain": "topsmmshop.com",
+    "name": "Topsmmshop.com",
+    "n": 2147483647,
+    "exact": true
+   },
+   {
+    "domain": "broncosmm.com",
+    "name": "BroncoSMM",
+    "n": 2147483647,
+    "exact": true
+   },
+   {
+    "domain": "enupanel.com",
+    "name": "EnuPanel",
+    "n": 2000000000,
+    "exact": false
+   },
+   {
+    "domain": "smmtool.org",
+    "name": "SMMTool",
+    "n": 2000000000,
+    "exact": false
+   }
+  ]
+ },
+ "networks": {
+  "groups": 42,
+  "panels": 104,
+  "largest": 4
+ },
+ "gone12": {
+  "found": 0,
+  "gone": 0,
+  "back": 0
+ },
+ "priced": {
+  "panels": 1291,
+  "services": 172,
+  "listings": 1423922
+ },
+ "median": {
+  "responseMs": 854
+ }
+}
