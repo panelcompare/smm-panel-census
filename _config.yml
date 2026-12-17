@@ -1,0 +1,8 @@
+title: "World census of SMM panels"
+description: "3,819 live SMM panels counted by country, software and price level. Open data, CC BY 4.0."
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude: [tests]
